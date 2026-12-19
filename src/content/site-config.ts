@@ -8,8 +8,8 @@ export const siteConfig = {
   description:
     "Đối tác tin cậy trong lĩnh vực huấn luyện an toàn lao động, đào tạo nghề, kiểm định an toàn, quan trắc môi trường lao động và tư vấn an toàn cho doanh nghiệp, nhà máy, khu công nghiệp trên toàn quốc.",
   address: "137/13 Đường số 59, Phường An Hội Tây, TP. Hồ Chí Minh",
-  hotline: "0909 970 044",
-  hotlineHref: "tel:0909970044",
+  hotline: "0973 408 834",
+  hotlineHref: "tel:0973408834",
   contactPerson: "Ms. Liên",
   email: "daotaoantoan1@gmail.com",
   // TODO: thay bằng tên miền thật khi công ty đã đăng ký domain
